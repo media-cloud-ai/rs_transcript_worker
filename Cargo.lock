@@ -2009,7 +2009,7 @@ dependencies = [
 [[package]]
 name = "mcai_worker_sdk"
 version = "2.2.2"
-source = "git+https://gitlab.com/media-cloud-ai/sdks/rs_mcai_worker_sdk.git?rev=ca225fbac510fad0b77a4a714a11e4f876d74d49#ca225fbac510fad0b77a4a714a11e4f876d74d49"
+source = "git+https://gitlab.com/media-cloud-ai/sdks/rs_mcai_worker_sdk.git?rev=51f1bbdcf60e19c0b269b75fe99d04edd5c93fe5#51f1bbdcf60e19c0b269b75fe99d04edd5c93fe5"
 dependencies = [
  "amq-protocol",
  "amq-protocol-types",
