@@ -1,6 +1,6 @@
 [package]
 name = "transcript_worker"
-version = "1.2.2"
+version = "1.2.3-rc1"
 authors = [
   "Marc-Antoine Arnaud <maarnaud@media-io.com>",
   "Nicolas Pierre <nico.pierre@icloud.com>",
@@ -23,8 +23,14 @@ tokio-tungstenite = { version = "0.10.1", features = [
 ], git = "https://github.com/media-cloud-ai/tokio-tungstenite.git" }
 
 [dependencies.mcai_worker_sdk]
+# branch = "feature/MINT-9111-sdk-route-worker-created-to-live-queue"
+# ⚠️  rev 51f1bbdc (MINT-9111) active la feature "media" qui est incompatible
+#     avec ffmpeg-next >= 7.1.0 (av_buffersink_get_channel_layout supprimée).
+#     → On reste sur fix/correct-json-management (ca225fb) pour ce worker.
+# branch = "fix/correct-json-management"
+# path = "../rs_mcai_worker_sdk"  # dev local uniquement — NE PAS COMMITTER
 git = "https://gitlab.com/media-cloud-ai/sdks/rs_mcai_worker_sdk.git"
-branch = "fix/correct-json-management"
+rev = "ca225fbac510fad0b77a4a714a11e4f876d74d49"
 features = ["media", "srt_data"]
 
 [build-dependencies]
