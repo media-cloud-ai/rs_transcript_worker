@@ -1,6 +1,6 @@
 [package]
 name = "transcript_worker"
-version = "1.2.2"
+version = "1.2.3-rc1"
 authors = [
   "Marc-Antoine Arnaud <maarnaud@media-io.com>",
   "Nicolas Pierre <nico.pierre@icloud.com>",
@@ -24,7 +24,7 @@ tokio-tungstenite = { version = "0.10.1", features = [
 
 [dependencies.mcai_worker_sdk]
 git = "https://gitlab.com/media-cloud-ai/sdks/rs_mcai_worker_sdk.git"
-branch = "fix/correct-json-management"
+rev = "51f1bbdcf60e19c0b269b75fe99d04edd5c93fe5"
 features = ["media", "srt_data"]
 
 [build-dependencies]
